@@ -13,4 +13,4 @@ labels:
 images:
 - name: exome-results-browsers
   newName: us-docker.pkg.dev/exac-gnomad/gnomad/exome-results-browsers
-  newTag: 76b9fc9-erb-prod-2026-10-22--10-36
+  newTag: 7984ef8-erb-prod-2026-12-02
